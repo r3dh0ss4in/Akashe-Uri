@@ -15,8 +15,6 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 // Akashe Uri
-// Screens: Main Menu, Game, Game Over (save name + score), Scores, Help, Credits.
-// Scores are saved in a JSON file called scores.json (in the folder you run the game from).
 public class Main extends JPanel implements ActionListener, KeyListener {
 
     // ---------- Settings ----------
