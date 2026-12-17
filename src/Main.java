@@ -297,9 +297,8 @@ public class Main extends JPanel implements ActionListener, KeyListener {
         paused = false;
     }
 
-    // =====================================================================
-    //  Scores (saved as JSON)
-    // =====================================================================
+
+    
     int bestScore() {
         return scores.isEmpty() ? 0 : scores.get(0).score;   // list is kept sorted, best first
     }
